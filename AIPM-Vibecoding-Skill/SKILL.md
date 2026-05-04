@@ -1,5 +1,5 @@
 ---
-name: vibe-coding-prd
+name: AIPM-Vibecoding-Skill
 description: 仅通过 /vibe-coding-prd 斜杠命令触发。不自动触发。Vibe Coding PRD 撰写工具——帮产品经理写出 AI 能直接执行的 PRD。四阶段门控流程（需求理解→架构设计→PRD撰写→自查输出），五个必写模块（产品定义、用户故事与验收标准、产品流程、界面规范、边界与兜底）。覆盖 Web/iOS/Android/小程序。
 ---
 

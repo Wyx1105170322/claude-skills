@@ -1,4 +1,4 @@
-# vibe-coding-prd
+# AIPM-Vibecoding-Skill
 
 Vibe Coding 场景下的 PRD 撰写技能。
 
@@ -41,7 +41,7 @@ AI 会自动进入四阶段门控流程：
 ## 文件结构
 
 ```
-vibe-coding-prd/
+AIPM-Vibecoding-Skill/
 ├── SKILL.md      ← 技能主文件（AI 读取的行为规范）
 ├── README.md     ← 本文件（给人看的说明）
 └── EXAMPLE.md    ← 完整示例（团队周报工具）
@@ -58,7 +58,7 @@ vibe-coding-prd/
 安装方式：
 ```bash
 # 复制整个文件夹到 skills 目录
-cp -r vibe-coding-prd/ ~/.claude/skills/
+cp -r AIPM-Vibecoding-Skill/ ~/.claude/skills/
 ```
 
 ## 核心理念
